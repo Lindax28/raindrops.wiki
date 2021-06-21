@@ -1,0 +1,3 @@
+The main play screen will contain clouds at the top of the screen. Raindrop graphics will be falling from the top of the screen towards the bottom of the screen, which contains a dam. Each raindrop contains a words that needs to be typed out by the user. Once typed out, the raindrop will evaporate. There is a counter in the upper left hand corner that keeps track of the number of words successfully typed. Each raindrop that reaches the dam will destroy 1/5th of the dam. Once the entire dam is destroyed, the game is over. 
+
+[Wireframe](https://wireframe.cc/wxKfa1)
